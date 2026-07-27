@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+*.log
+package.json
+package-lock.json
+bajic-pocetna.html
+img/**/*-orig.jpg
+img/**/*_flasa.jpeg
+burad_primer.jpg
+dunja_etiketa.jpeg
+jabuka_etiketa.jpeg
+sliva_etiketa.jpeg
+dunja_flasa.jpeg
+kajsija_flasa.jpeg
+viljamovka_flasa.jpeg

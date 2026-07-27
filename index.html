@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Destilerija Bajić — Exclusive 77</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1C1613;
+  --ink-2:#2A211B;
+  --gold:#C9A227;
+  --gold-lt:#E6CE86;
+  --gold-dk:#8C6D1F;
+  --paper:#F4F0E6;
+  --paper-2:#EAE4D5;
+  --dunja:#3A2617;
+  --sljiva:#101B36;
+  --jabuka:#F2CDB8;
+  --kajsija:#F0E7CD;
+  --viljamovka:#23231F;
+  --measure:64rem;
+  --display:"Oswald",system-ui,sans-serif;
+  --body:"Source Serif 4",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.75;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+.eyebrow{font-family:var(--display);font-weight:400;font-size:.75rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-dk);margin:0 0 1rem}
+.h2{font-family:var(--display);font-weight:500;font-size:clamp(1.75rem,4vw,2.75rem);letter-spacing:.06em;text-transform:uppercase;margin:0 0 1.25rem;line-height:1.15}
+.lede{font-size:1.1875rem;line-height:1.8;max-width:38rem;margin:0 auto}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.5rem}
+.rule{width:64px;height:1px;background:var(--gold);border:0;margin:1.75rem auto}
+section{padding:6rem 0}
+
+/* ---------- age gate ---------- */
+.gate{position:fixed;inset:0;z-index:100;background:rgba(20,16,13,.97);display:flex;align-items:center;justify-content:center;padding:1.5rem}
+.gate[hidden]{display:none}
+.gate-box{max-width:30rem;text-align:center;color:var(--paper)}
+.gate-box h1{font-family:var(--display);font-weight:500;font-size:1.5rem;letter-spacing:.14em;text-transform:uppercase;margin:1.5rem 0 .75rem}
+.gate-box p{font-size:1rem;color:#BDB2A4;margin:0 0 2rem}
+.gate-actions{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+.btn{font-family:var(--display);font-weight:500;font-size:.8125rem;letter-spacing:.2em;text-transform:uppercase;padding:.9rem 2rem;border:1px solid var(--gold);background:var(--gold);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s,color .2s}
+.btn:hover{background:var(--gold-lt);border-color:var(--gold-lt)}
+.btn-ghost{background:transparent;color:var(--paper);border-color:rgba(244,240,230,.35)}
+.btn-ghost:hover{background:rgba(244,240,230,.1);border-color:var(--paper);color:var(--paper)}
+.gate-note{font-size:.8125rem;color:#8A8076;margin-top:2rem;line-height:1.6}
+
+/* ---------- header ---------- */
+.site-head{position:fixed;top:0;left:0;right:0;z-index:50;padding:1.25rem 0;transition:background .3s,padding .3s;border-bottom:1px solid transparent}
+.site-head.solid{background:var(--ink);padding:.75rem 0;border-bottom-color:rgba(201,162,39,.25)}
+.head-in{max-width:var(--measure);margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.brand{font-family:var(--display);color:var(--paper);text-decoration:none;line-height:1.05}
+.brand b{display:block;font-weight:600;font-size:1.0625rem;letter-spacing:.18em}
+.brand span{display:block;font-weight:300;font-size:.625rem;letter-spacing:.3em;color:var(--gold)}
+.nav{display:flex;align-items:center;gap:1.75rem}
+.nav a{font-family:var(--display);font-weight:400;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--paper);text-decoration:none;opacity:.85}
+.nav a:hover{opacity:1;color:var(--gold-lt)}
+.lang{font-family:var(--display);font-size:.75rem;letter-spacing:.14em;color:var(--gold);padding-left:1.75rem;border-left:1px solid rgba(244,240,230,.2)}
+.lang a{text-decoration:none;opacity:.55}
+.lang a[aria-current]{opacity:1}
+.burger{display:none;background:none;border:0;color:var(--paper);font-size:1.5rem;cursor:pointer;padding:.25rem}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;background:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:8rem 1.5rem 5rem}
+.hero-photo{position:absolute;inset:0;overflow:hidden}
+.guilloche{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(120vh,130vw);opacity:.28;pointer-events:none}
+.hero-in{position:relative;max-width:44rem}
+.lockup-x{font-family:var(--display);font-weight:300;font-size:.8125rem;letter-spacing:.5em;text-transform:uppercase;color:var(--paper);margin:0 0 .5rem;padding-left:.5em}
+.lockup-77{font-family:var(--display);font-weight:700;font-size:clamp(5.5rem,20vw,11rem);line-height:.8;color:var(--paper);margin:0;letter-spacing:-.01em;text-shadow:.09em .09em 0 var(--gold)}
+.lockup-name{font-family:var(--display);font-weight:500;font-size:clamp(.9rem,2.6vw,1.25rem);letter-spacing:.3em;text-transform:uppercase;color:var(--paper);margin:2rem 0 0;padding:.85rem 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.hero p{color:#C8BCAC;font-size:1.125rem;max-width:30rem;margin:2rem auto 2.5rem}
+.scroll-cue{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);font-family:var(--display);font-size:.625rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(244,240,230,.5);text-decoration:none}
+.scroll-cue::after{content:"";display:block;width:1px;height:36px;background:linear-gradient(var(--gold),transparent);margin:.75rem auto 0}
+
+/* ---------- intro ---------- */
+.intro{background:var(--paper);text-align:center}
+.intro .h2 em{font-family:var(--body);font-style:italic;font-weight:300;text-transform:none;letter-spacing:0}
+
+/* ---------- shelf of labels ---------- */
+.shelf-head{text-align:center;margin-bottom:3.5rem}
+.shelf{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;align-items:end}
+.label{position:relative;display:block;text-decoration:none;padding:2.25rem 1rem 1.25rem;clip-path:polygon(50% 0,100% 16%,100% 100%,0 100%,0 16%);text-align:center;aspect-ratio:.66;transition:transform .35s ease;overflow:hidden}
+.label:hover,.label:focus-visible{transform:translateY(-12px)}
+.label .g{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:190%;opacity:.35;pointer-events:none}
+.label > *{position:relative}
+.l-x{font-family:var(--display);font-weight:300;font-size:.5rem;letter-spacing:.3em;margin:0}
+.l-77{font-family:var(--display);font-weight:700;font-size:2.5rem;line-height:.9;margin:.15rem 0 .5rem;text-shadow:.07em .07em 0 var(--gold)}
+.l-brand{font-family:var(--display);font-weight:500;font-size:.5rem;letter-spacing:.14em;padding:.3rem 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);margin:0}
+.l-cat{font-family:var(--display);font-weight:300;font-size:.5rem;letter-spacing:.22em;margin:.6rem 0 .9rem}
+.l-name{font-family:var(--display);font-weight:600;font-size:1.375rem;letter-spacing:.04em;margin:0;line-height:1}
+.l-script{font-family:"Pinyon Script",cursive;font-size:1rem;margin:.15rem 0 0;font-weight:400}
+.l-desc{font-family:var(--display);font-weight:400;font-size:.4375rem;letter-spacing:.09em;line-height:1.5;margin:.7rem 0 .55rem;border-bottom:1px solid var(--gold);padding-bottom:.55rem}
+.l-meta{font-family:var(--display);font-weight:300;font-size:.4375rem;letter-spacing:.07em;margin:0;display:flex;justify-content:space-between;gap:.3rem}
+.on-dark{background:var(--dunja);color:var(--paper)}
+.on-dark .l-77{color:var(--paper)}
+.on-navy{background:var(--sljiva);color:var(--paper)}
+.on-navy .l-77{color:var(--paper)}
+.on-black{background:var(--viljamovka);color:var(--paper)}
+.on-black .l-77{color:var(--paper)}
+.on-rose{background:var(--jabuka);color:#4A2A18}
+.on-rose .l-77{color:#2A1509}
+.on-cream{background:var(--kajsija);color:#4A3A18}
+.on-cream .l-77{color:#2A1F09}
+.shelf-foot{text-align:center;margin-top:3.5rem}
+
+/* ---------- barrique ---------- */
+.barrique{background:var(--ink);color:var(--paper);text-align:center;position:relative;overflow:hidden}
+.barrique .h2{color:var(--paper)}
+.barrique p{color:#C8BCAC}
+.barrique .script{font-family:"Pinyon Script",cursive;font-size:clamp(2.5rem,7vw,4rem);color:var(--gold);line-height:1;margin:0 0 .5rem}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-top:3.5rem;counter-reset:s}
+.step{counter-increment:s;padding-top:2.5rem;border-top:1px solid rgba(28,22,19,.18);position:relative}
+.step::before{content:counter(s,decimal-leading-zero);position:absolute;top:1rem;left:0;font-family:var(--display);font-weight:600;font-size:.75rem;letter-spacing:.2em;color:var(--gold-dk)}
+.step h3{font-family:var(--display);font-weight:500;font-size:1.125rem;letter-spacing:.1em;text-transform:uppercase;margin:0 0 .75rem}
+.step p{margin:0;font-size:1rem;color:#4A423B}
+
+/* ---------- visit ---------- */
+.visit{background:var(--paper-2)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.map-slot{aspect-ratio:4/3;border:1px solid rgba(28,22,19,.15);overflow:hidden;display:block}
+.map-slot img{width:100%;height:100%;object-fit:cover;display:block}
+.facts{list-style:none;padding:0;margin:2rem 0}
+.facts li{display:flex;gap:1.5rem;padding:.85rem 0;border-bottom:1px solid rgba(28,22,19,.12);font-size:1rem}
+.facts span{font-family:var(--display);font-size:.6875rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dk);flex:0 0 7rem;padding-top:.35rem}
+
+/* ---------- footer ---------- */
+.site-foot{background:var(--ink);color:#9C9086;padding:4rem 0 2rem;font-size:.9375rem}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(244,240,230,.12)}
+.site-foot h4{font-family:var(--display);font-weight:500;font-size:.6875rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 1.25rem}
+.site-foot ul{list-style:none;padding:0;margin:0}
+.site-foot li{margin-bottom:.6rem}
+.site-foot a{text-decoration:none}
+.site-foot a:hover{color:var(--paper)}
+.warn{margin-top:2rem;font-family:var(--display);font-weight:300;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:var(--paper);border:1px solid rgba(244,240,230,.25);padding:.85rem 1.25rem;display:inline-block}
+.colophon{padding-top:2rem;font-size:.8125rem;color:#6E655D;display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+
+@media(max-width:900px){
+  .shelf{grid-template-columns:repeat(2,1fr);gap:1.25rem}
+  .steps{grid-template-columns:1fr;gap:2.5rem}
+  .visit-grid{grid-template-columns:1fr;gap:2.5rem}
+  .foot-grid{grid-template-columns:1fr;gap:2.5rem}
+  .nav{display:none}
+  .burger{display:block}
+  section{padding:4.5rem 0}
+}
+@media(max-width:560px){
+  .shelf{grid-template-columns:1fr;max-width:20rem;margin:0 auto}
+  .label{aspect-ratio:auto;padding-bottom:1.75rem}
+  .flase-row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;gap:1.5rem;padding:0 0 1.5rem;-webkit-overflow-scrolling:touch;scrollbar-width:none;justify-content:flex-start}
+  .flase-row::-webkit-scrollbar{display:none}
+  .flasa-item{flex:0 0 75vw;scroll-snap-align:start}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+
+/* ---------- hero photo ---------- */
+.hero-photo picture,.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.hero-photo::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(20,16,13,.85) 20%,rgba(20,16,13,.55) 100%)}
+
+/* ---------- flaše ---------- */
+.flase{background:var(--paper-2)}
+.flase-row{display:flex;gap:2.5rem;justify-content:center;align-items:flex-end}
+.flasa-item{flex:1 1 0;min-width:0;text-align:center}
+.flasa-item picture{display:block}
+.flasa-item img{width:100%;height:auto;display:block}
+.flasa-name{font-family:var(--display);font-weight:600;font-size:.875rem;letter-spacing:.22em;text-transform:uppercase;margin:.875rem 0 0;color:var(--ink-2)}
+
+/* ---------- barrique photo ---------- */
+.barrique-bg{position:absolute;inset:0;width:100%;height:100%}
+.barrique-bg img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.barrique-scrim{position:absolute;inset:0;background:rgba(20,16,13,.78)}
+.barrique .wrap{position:relative;z-index:1}
+</style>
+</head>
+<body class="locked">
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate-box">
+    <svg width="52" height="52" viewBox="0 0 100 100" aria-hidden="true" style="margin:0 auto">
+      <text x="50" y="72" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="700" font-size="62" fill="#C9A227">77</text>
+    </svg>
+    <h1 id="gate-title">Da li imate 18 godina?</h1>
+    <p>Sadržaj ovog sajta namenjen je punoletnim osobama.</p>
+    <div class="gate-actions">
+      <button class="btn" id="gate-yes">Da, imam 18</button>
+      <a class="btn btn-ghost" href="https://www.google.com">Nemam</a>
+    </div>
+    <p class="gate-note">Ulaskom potvrđujete da ste punoletni. Zloupotreba alkohola štetna je po zdravlje.</p>
+  </div>
+</div>
+
+<header class="site-head" id="head">
+  <div class="head-in">
+    <a class="brand" href="#">
+      <b>BAJIĆ</b>
+      <span>DESTILERIJA</span>
+    </a>
+    <nav class="nav">
+      <a href="#rakije">Rakije</a>
+      <a href="#destilerija">Destilerija</a>
+      <a href="#proizvodnja">Proizvodnja</a>
+      <a href="#poseta">Poseta</a>
+      <a href="#kontakt">Kontakt</a>
+      <span class="lang"><a href="#" aria-current="true">SR</a> / <a href="#">EN</a></span>
+    </nav>
+    <button class="burger" aria-label="Meni">☰</button>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="hero-photo">
+    <picture>
+      <source type="image/webp" srcset="img/hero/hero-800.webp 800w, img/hero/hero-1400.webp 1400w, img/hero/hero-2000.webp 2000w" sizes="100vw">
+      <img src="img/hero/hero-2000.jpg" srcset="img/hero/hero-800.jpg 800w, img/hero/hero-1400.jpg 1400w, img/hero/hero-2000.jpg 2000w" sizes="100vw" width="2000" height="2667" alt="" loading="eager" fetchpriority="high">
+    </picture>
+  </div>
+  <svg class="guilloche" viewBox="-200 -200 400 400" aria-hidden="true">
+    <g fill="none" stroke="#C9A227" stroke-width=".7">
+      <ellipse rx="170" ry="62"/><ellipse rx="170" ry="62" transform="rotate(15)"/>
+      <ellipse rx="170" ry="62" transform="rotate(30)"/><ellipse rx="170" ry="62" transform="rotate(45)"/>
+      <ellipse rx="170" ry="62" transform="rotate(60)"/><ellipse rx="170" ry="62" transform="rotate(75)"/>
+      <ellipse rx="170" ry="62" transform="rotate(90)"/><ellipse rx="170" ry="62" transform="rotate(105)"/>
+      <ellipse rx="170" ry="62" transform="rotate(120)"/><ellipse rx="170" ry="62" transform="rotate(135)"/>
+      <ellipse rx="170" ry="62" transform="rotate(150)"/><ellipse rx="170" ry="62" transform="rotate(165)"/>
+    </g>
+  </svg>
+  <div class="hero-in">
+    <p class="lockup-x">Exclusive</p>
+    <p class="lockup-77">77</p>
+    <p class="lockup-name">Destilerija Bajić</p>
+    <p>Dvostruko destilovane rakije od voća iz sopstvenog voćnjaka. Pet sorti, jedan postupak, nijedna prečica.</p>
+    <a class="btn" href="#rakije">Pogledajte rakije</a>
+  </div>
+  <a class="scroll-cue" href="#destilerija">Niže</a>
+</div>
+
+<section class="intro" id="destilerija">
+  <div class="wrap">
+    <p class="eyebrow">Destilerija</p>
+    <h2 class="h2">Od voćnjaka <em>do flaše</em></h2>
+    <hr class="rule">
+    <p class="lede">Rakija se kod nas ne kupuje na buretu i ne dorađuje. Voće beremo zrelo, prevrelu kljuku pečemo dvaput, a srednju frakciju odvajamo ručno — onoliko koliko treba, ne onoliko koliko se isplati.</p>
+    <hr class="rule">
+    <a class="btn" href="#" style="background:transparent;color:var(--ink);border-color:var(--ink)">O destileriji</a>
+  </div>
+</section>
+
+<section id="rakije" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="shelf-head">
+      <p class="eyebrow">Linija Exclusive 77</p>
+      <h2 class="h2">Pet rakija</h2>
+      <hr class="rule">
+    </div>
+    <div class="shelf">
+
+      <a class="label on-dark" href="#">
+        <svg class="g" viewBox="-200 -200 400 400" aria-hidden="true"><g fill="none" stroke="#C9A227" stroke-width="1.6"><ellipse rx="170" ry="62"/><ellipse rx="170" ry="62" transform="rotate(30)"/><ellipse rx="170" ry="62" transform="rotate(60)"/><ellipse rx="170" ry="62" transform="rotate(90)"/><ellipse rx="170" ry="62" transform="rotate(120)"/><ellipse rx="170" ry="62" transform="rotate(150)"/></g></svg>
+        <p class="l-x">Exclusive</p>
+        <p class="l-77">77</p>
+        <p class="l-brand">· DESTILERIJA BAJIĆ ·</p>
+        <p class="l-cat">Quince Brandy</p>
+        <p class="l-name">DUNJA</p>
+        <p class="l-script">Barrique</p>
+        <p class="l-desc">DVOSTRUKO DESTILOVANA<br>RAKIJA OD DUNJE</p>
+        <p class="l-meta"><span>0,7 L</span><span>SERBIA</span><span>40% vol.</span></p>
+      </a>
+
+      <a class="label on-navy" href="#">
+        <svg class="g" viewBox="-200 -200 400 400" aria-hidden="true"><g fill="none" stroke="#C9A227" stroke-width="1.6"><ellipse rx="170" ry="62"/><ellipse rx="170" ry="62" transform="rotate(30)"/><ellipse rx="170" ry="62" transform="rotate(60)"/><ellipse rx="170" ry="62" transform="rotate(90)"/><ellipse rx="170" ry="62" transform="rotate(120)"/><ellipse rx="170" ry="62" transform="rotate(150)"/></g></svg>
+        <p class="l-x">Exclusive</p>
+        <p class="l-77">77</p>
+        <p class="l-brand">· DESTILERIJA BAJIĆ ·</p>
+        <p class="l-cat">Plum Brandy</p>
+        <p class="l-name">ŠLJIVA</p>
+        <p class="l-script">Barrique</p>
+        <p class="l-desc">DVOSTRUKO DESTILOVANA<br>RAKIJA OD ŠLJIVE</p>
+        <p class="l-meta"><span>0,7 L</span><span>SERBIA</span><span>40% vol.</span></p>
+      </a>
+
+      <a class="label on-rose" href="#">
+        <svg class="g" viewBox="-200 -200 400 400" aria-hidden="true"><g fill="none" stroke="#D08A5E" stroke-width="1.6"><ellipse rx="170" ry="62"/><ellipse rx="170" ry="62" transform="rotate(30)"/><ellipse rx="170" ry="62" transform="rotate(60)"/><ellipse rx="170" ry="62" transform="rotate(90)"/><ellipse rx="170" ry="62" transform="rotate(120)"/><ellipse rx="170" ry="62" transform="rotate(150)"/></g></svg>
+        <p class="l-x">Exclusive</p>
+        <p class="l-77">77</p>
+        <p class="l-brand">· DESTILERIJA BAJIĆ ·</p>
+        <p class="l-cat">Apple Brandy</p>
+        <p class="l-name">JABUKA</p>
+        <p class="l-desc">DVOSTRUKO DESTILOVANA<br>RAKIJA OD JABUKE</p>
+        <p class="l-meta"><span>0,7 L</span><span>SERBIA</span><span>40,5% vol.</span></p>
+      </a>
+
+      <a class="label on-cream" href="#">
+        <svg class="g" viewBox="-200 -200 400 400" aria-hidden="true"><g fill="none" stroke="#C9A227" stroke-width="1.6"><ellipse rx="170" ry="62"/><ellipse rx="170" ry="62" transform="rotate(30)"/><ellipse rx="170" ry="62" transform="rotate(60)"/><ellipse rx="170" ry="62" transform="rotate(90)"/><ellipse rx="170" ry="62" transform="rotate(120)"/><ellipse rx="170" ry="62" transform="rotate(150)"/></g></svg>
+        <p class="l-x">Exclusive</p>
+        <p class="l-77">77</p>
+        <p class="l-brand">· DESTILERIJA BAJIĆ ·</p>
+        <p class="l-cat">Apricot Brandy</p>
+        <p class="l-name">KAJSIJA</p>
+        <p class="l-desc">DVOSTRUKO DESTILOVANA<br>RAKIJA OD KAJSIJE</p>
+        <p class="l-meta"><span>0,7 L</span><span>SERBIA</span><span>40% vol.</span></p>
+      </a>
+
+      <a class="label on-black" href="#">
+        <svg class="g" viewBox="-200 -200 400 400" aria-hidden="true"><g fill="none" stroke="#C9A227" stroke-width="1.6"><ellipse rx="170" ry="62"/><ellipse rx="170" ry="62" transform="rotate(30)"/><ellipse rx="170" ry="62" transform="rotate(60)"/><ellipse rx="170" ry="62" transform="rotate(90)"/><ellipse rx="170" ry="62" transform="rotate(120)"/><ellipse rx="170" ry="62" transform="rotate(150)"/></g></svg>
+        <p class="l-x">Exclusive</p>
+        <p class="l-77">77</p>
+        <p class="l-brand">· DESTILERIJA BAJIĆ ·</p>
+        <p class="l-cat">Williams Pear</p>
+        <p class="l-name">VILJAMOVKA</p>
+        <p class="l-desc">DVOSTRUKO DESTILOVANA<br>RAKIJA OD VILJAMOVKE</p>
+        <p class="l-meta"><span>0,7 L</span><span>SERBIA</span><span>40% vol.</span></p>
+      </a>
+
+    </div>
+    <div class="shelf-foot">
+      <a class="btn" href="#" style="background:transparent;color:var(--ink);border-color:var(--ink)">Sve o rakijama</a>
+    </div>
+  </div>
+</section>
+
+<section class="flase" aria-label="Flaše rakija">
+  <div class="wrap">
+    <div class="flase-row">
+      <div class="flasa-item">
+        <picture>
+          <source type="image/webp" srcset="img/flase/dunja-400.webp 400w, img/flase/dunja-800.webp 800w, img/flase/dunja-1200.webp 1200w" sizes="(max-width:560px) 75vw, (max-width:900px) 30vw, 20vw">
+          <img src="img/flase/dunja-1200.jpg" srcset="img/flase/dunja-400.jpg 400w, img/flase/dunja-800.jpg 800w, img/flase/dunja-1200.jpg 1200w" sizes="(max-width:560px) 75vw, (max-width:900px) 30vw, 20vw" width="1200" height="1600" alt="Flaša rakije Dunja Barrique" loading="lazy">
+        </picture>
+        <p class="flasa-name">Dunja</p>
+      </div>
+      <div class="flasa-item">
+        <picture>
+          <source type="image/webp" srcset="img/flase/kajsija-400.webp 400w, img/flase/kajsija-800.webp 800w, img/flase/kajsija-1200.webp 1200w" sizes="(max-width:560px) 75vw, (max-width:900px) 30vw, 20vw">
+          <img src="img/flase/kajsija-1200.jpg" srcset="img/flase/kajsija-400.jpg 400w, img/flase/kajsija-800.jpg 800w, img/flase/kajsija-1200.jpg 1200w" sizes="(max-width:560px) 75vw, (max-width:900px) 30vw, 20vw" width="1200" height="1600" alt="Flaša rakije Kajsija" loading="lazy">
+        </picture>
+        <p class="flasa-name">Kajsija</p>
+      </div>
+      <div class="flasa-item">
+        <picture>
+          <source type="image/webp" srcset="img/flase/viljamovka-400.webp 400w, img/flase/viljamovka-800.webp 800w, img/flase/viljamovka-1200.webp 1200w" sizes="(max-width:560px) 75vw, (max-width:900px) 30vw, 20vw">
+          <img src="img/flase/viljamovka-1200.jpg" srcset="img/flase/viljamovka-400.jpg 400w, img/flase/viljamovka-800.jpg 800w, img/flase/viljamovka-1200.jpg 1200w" sizes="(max-width:560px) 75vw, (max-width:900px) 30vw, 20vw" width="1200" height="1600" alt="Flaša rakije Viljamovka" loading="lazy">
+        </picture>
+        <p class="flasa-name">Viljamovka</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="barrique">
+  <div class="barrique-bg" aria-hidden="true">
+    <picture>
+      <source type="image/webp" srcset="img/sekcije/barrique-800.webp 800w, img/sekcije/barrique-1400.webp 1400w, img/sekcije/barrique-2000.webp 2000w" sizes="100vw">
+      <img src="img/sekcije/barrique-2000.jpg" srcset="img/sekcije/barrique-800.jpg 800w, img/sekcije/barrique-1400.jpg 1400w, img/sekcije/barrique-2000.jpg 2000w" sizes="100vw" width="2000" height="1333" alt="" loading="lazy">
+    </picture>
+  </div>
+  <div class="barrique-scrim" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold)">Dunja i šljiva</p>
+    <p class="script">Barrique</p>
+    <h2 class="h2">Odležano u hrastu</h2>
+    <hr class="rule">
+    <p class="lede">Dve sorte odlaze u burad od slavonskog hrasta i tamo miruju. Boju i vanilu ne dodajemo — dolaze iz drveta, sporo, i zato ih ima samo kada ih ima.</p>
+  </div>
+</section>
+
+<section id="proizvodnja">
+  <div class="wrap">
+    <div style="text-align:center">
+      <p class="eyebrow">Proizvodnja</p>
+      <h2 class="h2">Tri koraka</h2>
+      <hr class="rule">
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Berba</h3>
+        <p>Voće se bere u punoj zrelosti i prerađuje istog dana. Ništa otkupljeno, ništa palo.</p>
+      </div>
+      <div class="step">
+        <h3>Dvostruka destilacija</h3>
+        <p>Meka rakija ide u drugo pečenje. Prvenac i patoku odvajamo ručno, po mirisu, ne po satu.</p>
+      </div>
+      <div class="step">
+        <h3>Odležavanje</h3>
+        <p>Bistre rakije miruju u inoksu, dunja i šljiva u hrastovim buradima do zaokruženja.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="poseta">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="eyebrow">Poseta</p>
+      <h2 class="h2">Svratite<br>na degustaciju</h2>
+      <p style="margin:0;color:#4A423B">Destilerija je otvorena za posetioce. Obilazak traje oko četrdeset minuta i završava se degustacijom svih pet rakija.</p>
+      <ul class="facts">
+        <li><span>Adresa</span>Ulica i broj, mesto</li>
+        <li><span>Radno vreme</span>Petak–nedelja, 10–18h</li>
+        <li><span>Najava</span>Obavezna, telefonom</li>
+        <li><span>Jezici</span>Srpski, engleski</li>
+      </ul>
+      <a class="btn" href="#kontakt">Zakažite obilazak</a>
+    </div>
+    <picture class="map-slot">
+      <source type="image/webp" srcset="img/sekcije/poseta-800.webp 800w, img/sekcije/poseta-1400.webp 1400w" sizes="(max-width:900px) 100vw, 50vw">
+      <img src="img/sekcije/poseta-1400.jpg" srcset="img/sekcije/poseta-800.jpg 800w, img/sekcije/poseta-1400.jpg 1400w" sizes="(max-width:900px) 100vw, 50vw" width="1400" height="788" alt="Unutrašnjost podruma sa hrastovim buradima" loading="lazy">
+    </picture>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot" id="kontakt">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Destilerija Bajić</h4>
+        <p style="margin:0 0 1rem">Ulica i broj<br>Poštanski broj, mesto<br>Srbija</p>
+        <p style="margin:0"><a href="tel:">+381 __ ___ ____</a><br><a href="mailto:">info@destilerijabajic.rs</a></p>
+        <p class="warn">Zabranjena prodaja licima mlađim od 18 godina</p>
+      </div>
+      <div>
+        <h4>Rakije</h4>
+        <ul>
+          <li><a href="#">Dunja Barrique</a></li>
+          <li><a href="#">Šljiva Barrique</a></li>
+          <li><a href="#">Jabuka</a></li>
+          <li><a href="#">Kajsija</a></li>
+          <li><a href="#">Viljamovka</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sajt</h4>
+        <ul>
+          <li><a href="#destilerija">Destilerija</a></li>
+          <li><a href="#proizvodnja">Proizvodnja</a></li>
+          <li><a href="#poseta">Poseta</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Politika privatnosti</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="colophon">
+      <span>© 2026 Destilerija Bajić</span>
+      <span>Izrada sajta — Rondo</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var gate = document.getElementById('gate');
+  if (document.cookie.indexOf('bajic_age=1') > -1) {
+    gate.hidden = true;
+    document.body.classList.remove('locked');
+  } else {
+    document.getElementById('gate-yes').focus();
+  }
+  document.getElementById('gate-yes').addEventListener('click', function(){
+    document.cookie = 'bajic_age=1; max-age=' + 60*60*24*30 + '; path=/; samesite=lax';
+    gate.hidden = true;
+    document.body.classList.remove('locked');
+  });
+  gate.addEventListener('keydown', function(e){
+    if (e.key !== 'Tab') return;
+    var f = gate.querySelectorAll('button, a[href]');
+    var first = f[0], last = f[f.length-1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  var head = document.getElementById('head');
+  var onScroll = function(){ head.classList.toggle('solid', window.scrollY > 80); };
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+})();
+</script>
+</body>
+</html>
